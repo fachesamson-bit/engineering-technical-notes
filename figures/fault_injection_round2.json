@@ -1,0 +1,203 @@
+[
+  {
+    "id": "P1",
+    "project": "airfoil-panel-method",
+    "fault": "Vortex panel tangential velocity sign flipped",
+    "tests_failed": 4,
+    "tests_total": 17,
+    "caught_by": [
+      "test_naca0012_inviscid_lift_at_5_deg",
+      "test_pressure_lift_agrees_with_circulation_lift",
+      "test_quarter_chord_moment_close_to_thin_airfoil",
+      "test_thin_symmetric_airfoil_lift_slope_near_2pi"
+    ],
+    "detected": true
+  },
+  {
+    "id": "P2",
+    "project": "airfoil-panel-method",
+    "fault": "Kutta condition right-hand side set to zero",
+    "tests_failed": 2,
+    "tests_total": 17,
+    "caught_by": [
+      "test_kutta_condition_holds_in_solution"
+    ],
+    "detected": true
+  },
+  {
+    "id": "P3",
+    "project": "airfoil-panel-method",
+    "fault": "Self-induced angle on own panel 0 instead of pi",
+    "tests_failed": 8,
+    "tests_total": 17,
+    "caught_by": [
+      "test_cylinder_pressure_matches_exact",
+      "test_lift_converges_with_panel_count",
+      "test_naca0012_inviscid_lift_at_5_deg",
+      "test_panel_zero_lift_angle_close_to_thin_airfoil",
+      "test_quarter_chord_moment_close_to_thin_airfoil",
+      "test_thin_symmetric_airfoil_lift_slope_near_2pi"
+    ],
+    "detected": true
+  },
+  {
+    "id": "P4",
+    "project": "airfoil-panel-method",
+    "fault": "Cp computed from speed instead of speed squared",
+    "tests_failed": 10,
+    "tests_total": 17,
+    "caught_by": [
+      "test_cylinder_pressure_matches_exact",
+      "test_naca0012_inviscid_lift_at_5_deg",
+      "test_panel_zero_lift_angle_close_to_thin_airfoil",
+      "test_pressure_lift_agrees_with_circulation_lift",
+      "test_quarter_chord_moment_close_to_thin_airfoil",
+      "test_symmetric_airfoil_odd_in_alpha",
+      "test_symmetric_airfoil_zero_lift_at_zero_alpha",
+      "test_thin_symmetric_airfoil_lift_slope_near_2pi"
+    ],
+    "detected": true
+  },
+  {
+    "id": "P5",
+    "project": "airfoil-panel-method",
+    "fault": "NACA thickness coefficient typo (0.2969 -> 0.2696)",
+    "tests_failed": 7,
+    "tests_total": 17,
+    "caught_by": [
+      "test_lift_converges_with_panel_count",
+      "test_naca0012_inviscid_lift_at_5_deg",
+      "test_naca_closed_trailing_edge_and_thickness",
+      "test_panel_zero_lift_angle_close_to_thin_airfoil",
+      "test_pressure_lift_agrees_with_circulation_lift",
+      "test_quarter_chord_moment_close_to_thin_airfoil",
+      "test_thin_symmetric_airfoil_lift_slope_near_2pi"
+    ],
+    "detected": true
+  },
+  {
+    "id": "B1",
+    "project": "wing-beam-fem",
+    "fault": "Mass matrix diagonal 156 -> 150",
+    "tests_failed": 3,
+    "tests_total": 14,
+    "caught_by": [
+      "test_element_matrices_symmetric_and_rigid_body_modes",
+      "test_frequencies_match_exact",
+      "test_frequency_convergence_is_fourth_order"
+    ],
+    "detected": true
+  },
+  {
+    "id": "B2",
+    "project": "wing-beam-fem",
+    "fault": "Stiffness rotational term 4L^2 -> 3L^2",
+    "tests_failed": 10,
+    "tests_total": 14,
+    "caught_by": [
+      "test_bending_moment_converges_to_statics",
+      "test_element_matrices_symmetric_and_rigid_body_modes",
+      "test_frequencies_match_exact",
+      "test_frequency_convergence_is_fourth_order",
+      "test_tapered_beam_self_convergence",
+      "test_tip_point_load_exact",
+      "test_uniform_load_nodal_deflection_exact"
+    ],
+    "detected": true
+  },
+  {
+    "id": "B3",
+    "project": "wing-beam-fem",
+    "fault": "Load integration with 1 Gauss point instead of 6",
+    "tests_failed": 3,
+    "tests_total": 14,
+    "caught_by": [
+      "test_uniform_load_nodal_deflection_exact"
+    ],
+    "detected": true
+  },
+  {
+    "id": "B4",
+    "project": "wing-beam-fem",
+    "fault": "Root slope left free (pinned, not clamped)",
+    "tests_failed": 10,
+    "tests_total": 14,
+    "caught_by": [
+      "test_bending_moment_converges_to_statics",
+      "test_frequencies_match_exact",
+      "test_frequency_convergence_is_fourth_order",
+      "test_tapered_beam_self_convergence",
+      "test_tip_point_load_exact",
+      "test_uniform_load_nodal_deflection_exact"
+    ],
+    "detected": true
+  },
+  {
+    "id": "B5",
+    "project": "wing-beam-fem",
+    "fault": "Frequency returned in rad/s, labeled Hz",
+    "tests_failed": 2,
+    "tests_total": 14,
+    "caught_by": [
+      "test_frequencies_match_exact",
+      "test_frequency_convergence_is_fourth_order"
+    ],
+    "detected": true
+  },
+  {
+    "id": "A1",
+    "project": "aircraft-performance",
+    "fault": "Lapse rate sign flipped",
+    "tests_failed": 3,
+    "tests_total": 20,
+    "caught_by": [
+      "test_isa_table"
+    ],
+    "detected": true
+  },
+  {
+    "id": "A2",
+    "project": "aircraft-performance",
+    "fault": "Gas constant typo (287.05287 -> 287.5287)",
+    "tests_failed": 4,
+    "tests_total": 20,
+    "caught_by": [
+      "test_isa_table"
+    ],
+    "detected": true
+  },
+  {
+    "id": "A3",
+    "project": "aircraft-performance",
+    "fault": "Oswald efficiency dropped from K",
+    "tests_failed": 1,
+    "tests_total": 20,
+    "caught_by": [
+      "test_drag_polar_against_hand_calculation"
+    ],
+    "detected": true
+  },
+  {
+    "id": "A4",
+    "project": "aircraft-performance",
+    "fault": "Minimum power speed factor 3^(1/4) -> 3^(1/2)",
+    "tests_failed": 1,
+    "tests_total": 20,
+    "caught_by": [
+      "test_min_power_speed_matches_numerical_minimum"
+    ],
+    "detected": true
+  },
+  {
+    "id": "A5",
+    "project": "aircraft-performance",
+    "fault": "Constant-speed range replaced by Breguet log form",
+    "tests_failed": 4,
+    "tests_total": 20,
+    "caught_by": [
+      "test_constant_speed_range_below_breguet_cruise_climb",
+      "test_time_marching_range_matches_closed_form"
+    ],
+    "detected": true
+  }
+]

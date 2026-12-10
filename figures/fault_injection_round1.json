@@ -1,0 +1,122 @@
+[
+  {
+    "id": "P1",
+    "project": "airfoil-panel-method",
+    "fault": "Vortex panel tangential velocity sign flipped",
+    "tests_failed": 4,
+    "tests_total": 15,
+    "detected": true
+  },
+  {
+    "id": "P2",
+    "project": "airfoil-panel-method",
+    "fault": "Kutta condition right-hand side set to zero",
+    "tests_failed": 0,
+    "tests_total": 15,
+    "detected": false
+  },
+  {
+    "id": "P3",
+    "project": "airfoil-panel-method",
+    "fault": "Self-induced angle on own panel 0 instead of pi",
+    "tests_failed": 8,
+    "tests_total": 15,
+    "detected": true
+  },
+  {
+    "id": "P4",
+    "project": "airfoil-panel-method",
+    "fault": "Cp computed from speed instead of speed squared",
+    "tests_failed": 10,
+    "tests_total": 15,
+    "detected": true
+  },
+  {
+    "id": "P5",
+    "project": "airfoil-panel-method",
+    "fault": "NACA thickness coefficient typo (0.2969 -> 0.2696)",
+    "tests_failed": 7,
+    "tests_total": 15,
+    "detected": true
+  },
+  {
+    "id": "B1",
+    "project": "wing-beam-fem",
+    "fault": "Mass matrix diagonal 156 -> 150",
+    "tests_failed": 3,
+    "tests_total": 14,
+    "detected": true
+  },
+  {
+    "id": "B2",
+    "project": "wing-beam-fem",
+    "fault": "Stiffness rotational term 4L^2 -> 3L^2",
+    "tests_failed": 10,
+    "tests_total": 14,
+    "detected": true
+  },
+  {
+    "id": "B3",
+    "project": "wing-beam-fem",
+    "fault": "Load integration with 1 Gauss point instead of 6",
+    "tests_failed": 3,
+    "tests_total": 14,
+    "detected": true
+  },
+  {
+    "id": "B4",
+    "project": "wing-beam-fem",
+    "fault": "Root slope left free (pinned, not clamped)",
+    "tests_failed": 10,
+    "tests_total": 14,
+    "detected": true
+  },
+  {
+    "id": "B5",
+    "project": "wing-beam-fem",
+    "fault": "Frequency returned in rad/s, labeled Hz",
+    "tests_failed": 2,
+    "tests_total": 14,
+    "detected": true
+  },
+  {
+    "id": "A1",
+    "project": "aircraft-performance",
+    "fault": "Lapse rate sign flipped",
+    "tests_failed": 3,
+    "tests_total": 19,
+    "detected": true
+  },
+  {
+    "id": "A2",
+    "project": "aircraft-performance",
+    "fault": "Gas constant typo (287.05287 -> 287.5287)",
+    "tests_failed": 4,
+    "tests_total": 19,
+    "detected": true
+  },
+  {
+    "id": "A3",
+    "project": "aircraft-performance",
+    "fault": "Oswald efficiency dropped from K",
+    "tests_failed": 0,
+    "tests_total": 19,
+    "detected": false
+  },
+  {
+    "id": "A4",
+    "project": "aircraft-performance",
+    "fault": "Minimum power speed factor 3^(1/4) -> 3^(1/2)",
+    "tests_failed": 1,
+    "tests_total": 19,
+    "detected": true
+  },
+  {
+    "id": "A5",
+    "project": "aircraft-performance",
+    "fault": "Constant-speed range replaced by Breguet log form",
+    "tests_failed": 4,
+    "tests_total": 19,
+    "detected": true
+  }
+]
